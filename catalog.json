@@ -1,6 +1,14 @@
 {
   "apps": [
     {
+      "id": "autotype",
+      "name": "AutoType",
+      "description": "Types your text into Google Docs in your own typing style, with draft revisions and natural breaks.",
+      "repo": "NoFrickinU/autotype",
+      "ref": "main",
+      "icon": "https://raw.githubusercontent.com/NoFrickinU/autotype/main/app.ico"
+    },
+    {
       "id": "linklite",
       "name": "LinkLite",
       "description": "Companion app for Link PCLink: logic-gate tuning game, live data, log doctor, table helper and a local AI coach.",
